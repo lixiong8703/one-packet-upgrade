@@ -5,6 +5,47 @@
 //
 // --- Candidate pool & elimination tournament (blind-text, judge brief order) ---
 // Pool: 18 lines, all script-measured 101-148 chars, exactly one sentence each.
+// Full texts (restored R4 from the R2 build session transcript, jsonl seq 28;
+// re-measured independently R4, values match R2's own measurement exactly):
+//  #1 148c/28w Toast the dry noodle block in sesame oil until golden, then
+//    simmer it in its own broth with a knob of miso butter so every strand
+//    tastes wok-kissed.
+//  #2 143c/26w Brown a spoonful of butter with smashed garlic and a splash of
+//    soy, then swirl it through the noodles so every strand glistens, nutty
+//    and rich.
+//  #3 142c/27w Char spring onions in a dry pan until blackened at the edges,
+//    then scatter them over the bowl with a squeeze of lime for smoke and
+//    brightness.
+//  #4 138c/27w Stir a spoonful of white miso and a knob of butter into the hot
+//    broth until it turns silky, then crown the bowl with crisp fried shallots.
+//  #5 133c/24w Bloom dried shrimp and garlic in hot oil, pour it sizzling over
+//    the noodles, and finish with torn lime leaf and cracked black pepper.
+//  #6 128c/24w Simmer the noodles in half the water with a spoon of bone-broth
+//    gelatin so the soup clings thick and glossy like a ramen shop's. (CHAMPION)
+//  #7 135c/26w Fry the noodle block in a hot oiled wok until its edges crisp and
+//    blister, then drown it in the seasoned broth for crunch against silk.
+//  #8 133c/24w Whisk tahini, black vinegar and a little hot broth into a creamy
+//    sauce, then toss the noodles in it with toasted sesame and scallion.
+//  #9 134c/25w Drop a spoonful of gochujang and a splash of rice vinegar into
+//    the broth, then crown it with pickled mustard greens for heat and bite.
+//  #10 127c/23w Toast nori sheets over a flame until they crackle, crumble them
+//    over the noodles with sesame oil and a tumble of bonito flakes.
+//  #11 113c/22w Simmer the noodles in dashi with a strip of kombu, then finish
+//    with yuzu zest and a drizzle of smoked sesame oil.
+//  #12 132c/26w Fry garlic chips in oil until golden, spoon the garlicky oil
+//    over the noodles with a dash of fish sauce and a tangle of fresh herbs.
+//  #13 133c/23w Stir peanut butter, lime juice and fish sauce into the broth
+//    until it turns velvety, then top with crushed peanuts and chilli flakes.
+//  #14 131c/27w Char a whole tomato and a knob of ginger in a dry pan, crush
+//    them into the broth for a smoky, bright depth no packet ever promises.
+//  #15 101c/20w Melt black garlic oil into the broth and top the bowl with
+//    crisped kale and a whisper of smoked salt.
+//  #16 125c/22w Simmer the noodles in coconut milk spiked with curry paste,
+//    then finish with lime leaf, fried shallots and a squeeze of lime.
+//  #17 122c/22w Fold a spoonful of kimchi brine into the broth, then top with
+//    seared mushrooms and toasted sesame for sour heat and umami.
+//  #18 135c/26w Toast the dry noodles in butter until they smell like a bakery,
+//    then cook them in the broth with a splash of soy and charred scallions.
 // Round 1 (freshness, criterion 5): cut #13 peanut butter (well-known combo),
 //   #16 coconut milk + curry paste (standard in SE Asia).
 // Round 2 (vividness, criterion 3): cut #11 dashi/kombu/yuzu (one sensory note),

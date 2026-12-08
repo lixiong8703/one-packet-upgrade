@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
-[![bounty](https://img.shields.io/badge/bounty-u--bryanphan--one--packet--one--genius--upgrade--81ecf7d8-blue)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![rank](https://img.shields.io/badge/rank-1st%20place%20%E2%80%94%20%242-blue)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![reward](https://img.shields.io/badge/reward-%242-green)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/lixiong8703/one-packet-upgrade/rank.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/lixiong8703/one-packet-upgrade/reward.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 Entry for [One Packet, One Genius Upgrade](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8) on make.fun.
 
